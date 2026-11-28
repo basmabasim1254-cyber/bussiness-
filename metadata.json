@@ -1,0 +1,6 @@
+{
+  "name": "B & B Enterprises",
+  "description": "Washing liquids, floor cleaners, fabric conditioners, dishwash, toilet cleaner, and phenol with free home delivery across Pudukkottai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
